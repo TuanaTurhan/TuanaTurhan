@@ -2,7 +2,16 @@
 
 🎓 **M.S. Computer Science Student** at **Quinnipiac University**
 
-I am an M.S. Computer Science student with research interests in **Machine Learning**, **Retrieval-Augmented Generation (RAG)**, and **Time Series Forecasting**. My work focuses on bridging academic research with real-world applications by developing scalable and reliable AI solutions.
+I am an M.S. Computer Science student with research interests in **Artificial Intelligence**, **Machine Learning**, **Retrieval-Augmented Generation (RAG)**, and **Time Series Forecasting**. My work focuses on developing AI systems that bridge academic research with real-world applications through scalable and reliable solutions.
+
+---
+
+## 👩‍💻 About Me
+
+- 🔬 Interested in AI Research and Machine Learning
+- 📈 Exploring Retrieval-Augmented Generation (RAG) and Time Series Forecasting
+- 🌟 Graduate of the Quinnipiac Honors Program
+- 🎯 Aspiring Ph.D. researcher in Artificial Intelligence
 
 ---
 
@@ -24,11 +33,11 @@ A memory-efficient Retrieval-Augmented Generation framework for Time Series Fore
 
 ### QChat
 
-An AI-powered university assistant that leverages Retrieval-Augmented Generation to provide accurate answers to campus-related questions.
+An AI-powered university assistant that leverages Retrieval-Augmented Generation to provide accurate and context-aware answers to campus-related questions.
 
 ### Trust-Aware RAG *(In Progress)*
 
-Researching retrieval strategies that improve the reliability and transparency of Retrieval-Augmented Generation systems.
+Researching trust-aware retrieval strategies to improve the reliability, transparency, and robustness of Retrieval-Augmented Generation systems.
 
 ---
 
