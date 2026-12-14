@@ -1,78 +1,46 @@
-# Hi, I'm Tuana Turhan 👋
+# Tuana Berfin Turhan
 
-🎓 **M.S. Computer Science Student** at **Quinnipiac University**
+M.S. student in Computer Science at Quinnipiac University. Applying to PhD programs for Fall 2027.
 
-I am an M.S. Computer Science student with research interests in **Artificial Intelligence**, **Machine Learning**, **Retrieval-Augmented Generation (RAG)**, and **Time Series Forecasting**. My work focuses on developing AI systems that bridge academic research with real-world applications through scalable and reliable solutions.
+My research asks when a language model should trust the documents it retrieves, and what it should do when those documents are wrong. I am also interested in making retrieval smaller and cheaper without losing accuracy.
 
----
+## Research interests
 
-## 👩‍💻 About Me
+- Trustworthy retrieval-augmented generation (RAG)
+- Misinformation and knowledge conflicts in LLMs
+- Efficient retrieval for time series forecasting
 
-- 🔬 Interested in AI Research and Machine Learning
-- 📈 Exploring Retrieval-Augmented Generation (RAG) and Time Series Forecasting
-- 🌟 Graduate of the Quinnipiac Honors Program
-- 🎯 Aspiring Ph.D. researcher in Artificial Intelligence
+## Projects
 
----
+### Trust-Aware RAG (M.S. thesis, in progress)
 
-## 🔬 Research Interests
+After retrieval and before answering, the system decides whether to use the documents, verify them, search for more, or decline to answer. I reproduced Corrective RAG (CRAG) on PopQA and built PopQA-Conflict, a benchmark where fake documents are mixed in with real ones. CRAG drops from 71.5% to 38.2% on the corrupted questions. Advisor: Dr. Soumyashree Sahoo.
 
-- Artificial Intelligence
-- Machine Learning
-- Retrieval-Augmented Generation (RAG)
-- Time Series Forecasting
-- Data Science
+### TS-RAG Adaptive Retrieval
 
----
-
-## 🚀 Current Projects
-
-### TS-RAG
-
-A memory-efficient Retrieval-Augmented Generation framework for Time Series Forecasting, designed to significantly reduce storage requirements while maintaining forecasting performance.
+TS-RAG uses a 4.77 GB global knowledge base for time series forecasting. This project tests whether a small, dataset-specific one can do the same job. A 168 MB version, 28 times smaller, kept forecasting accuracy close to the original.
 
 ### QChat
 
-An AI-powered university assistant that leverages Retrieval-Augmented Generation to provide accurate and context-aware answers to campus-related questions.
+A RAG chatbot that answers questions about Quinnipiac student services. Built as my senior capstone project with a team and presented at the university's senior project day.
 
-### Trust-Aware RAG *(In Progress)*
+### SpeakEasy AI
 
-Researching trust-aware retrieval strategies to improve the reliability, transparency, and robustness of Retrieval-Augmented Generation systems.
+An English-to-Turkish voice translator, built as a team project for a graduate NLP course.
 
----
+## Background
 
-## 💻 Tech Stack
+- B.S. in Computer Science, Magna Cum Laude, Quinnipiac University Honors Program, minor in Mathematics
+- First place at hackathons in 2024 and 2026
+- Former NCAA Division I volleyball player
 
-### Languages
+## Tools
 
-- Python
-- Java
-- SQL
-- JavaScript
+**Languages:** Python, Java, SQL, JavaScript
+**ML and data:** PyTorch, scikit-learn, pandas, NumPy, FAISS, LangChain
+**Databases and cloud:** MySQL, MongoDB, AWS
+**Other:** Git, Docker
 
-### AI & Data Science
+## Contact
 
-- PyTorch
-- Scikit-learn
-- Pandas
-- NumPy
-- FAISS
-- LangChain
-
-### Databases & Cloud
-
-- MongoDB
-- MySQL
-- AWS
-
-### Tools
-
-- Git
-- GitHub
-- Docker
-
----
-
-## 📫 Connect with Me
-
-- 💼 LinkedIn
+[LinkedIn](https://www.linkedin.com/in/tuana-turhan)
