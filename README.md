@@ -39,7 +39,7 @@ An English-to-Turkish voice translator, built as a team project for a graduate N
 
 **Experience**
 - Graduate Assistant, Data Analyst, Office of Career Development, Quinnipiac University (2026-present)
-- Engineering Intern, Mirion Technologies (Summer 2026)
+- Computer Science Intern, Mirion Technologies (Summer 2026)
 - STEM Tutor, Quinnipiac University (2026)
 - Undergraduate Researcher, DNA and ribosomal sequence analysis with Prof. Jonathan Blake (2025-2026)
 - Front-End Development Intern, Altheros Capital (Summer 2025)
