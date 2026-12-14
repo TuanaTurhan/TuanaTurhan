@@ -30,16 +30,37 @@ An English-to-Turkish voice translator, built as a team project for a graduate N
 
 ## Background
 
-- B.S. in Computer Science, Magna Cum Laude, Quinnipiac University Honors Program, minor in Mathematics
+**Education**
+- M.S. in Computer Science (thesis track), Quinnipiac University, expected May 2027
+- B.S. in Computer Science, Quinnipiac University, May 2026. GPA 3.89, Magna Cum Laude, minor in Mathematics
+- Quinnipiac University Honors Program
+- Dean's List every semester (2023-2026)
+- Vincennes University, Engineering Science (2022-2023). Dean's List
+
+**Experience**
+- Graduate Assistant, Data Analyst, Office of Career Development, Quinnipiac University (2026-present)
+- Engineering Intern, Mirion Technologies (Summer 2026)
+- STEM Tutor, Quinnipiac University (2026)
+- Undergraduate Researcher, DNA and ribosomal sequence analysis with Prof. Jonathan Blake (2025-2026)
+- Front-End Development Intern, Altheros Capital (Summer 2025)
+
+**Honors and activities**
 - First place at hackathons in 2024 and 2026
-- Former NCAA Division I volleyball player
+- NCAA Division I volleyball, Quinnipiac University
+- NJCAA Region 24 champion with the Vincennes University volleyball team
+- Sawhney Leadership Program, Quinnipiac University
 
 ## Tools
 
-**Languages:** Python, Java, SQL, JavaScript
-**ML and data:** PyTorch, scikit-learn, pandas, NumPy, FAISS, LangChain
-**Databases and cloud:** MySQL, MongoDB, AWS
-**Other:** Git, Docker
+| Area | Tools |
+|---|---|
+| Languages | Python, Java, SQL, JavaScript, TypeScript |
+| Machine learning | PyTorch, scikit-learn, Hugging Face Transformers |
+| Retrieval and LLMs | FAISS, LangChain, NLI-based verification, web search APIs |
+| Time series | Chronos-Bolt, TS-RAG |
+| Data | pandas, NumPy, Matplotlib |
+| Databases and cloud | MySQL, MongoDB, AWS |
+| Systems and tools | Linux (Ubuntu), Git, Docker, multiprocessing |
 
 ## Contact
 
